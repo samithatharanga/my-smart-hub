@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Hub | ST Imagix</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+    <style>
+        /* --- HIGH VALUE UI DESIGN --- */
+        :root {
+            --primary-bg: linear-gradient(135deg, #667eea 0%, #764ba2 100%); /* පසුබිම් පාට (Change this for clients) */
+            --glass-bg: rgba(255, 255, 255, 0.15);
+            --glass-border: rgba(255, 255, 255, 0.2);
+            --text-color: white;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: var(--primary-bg);
+            color: var(--text-color);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .phone-container {
+            width: 100%;
+            max-width: 400px;
+            padding: 20px;
+        }
+
+        /* Profile Area */
+        .profile-section {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .profile-img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 3px solid rgba(255,255,255,0.5);
+            object-fit: cover;
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+        }
+
+        .shop-name {
+            font-size: 24px;
+            font-weight: bold;
+            margin-top: 10px;
+            text-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .tagline {
+            font-size: 14px;
+            opacity: 0.9;
+            margin-top: 5px;
+        }
+
+        /* The Magic Buttons (Glassmorphism) */
+        .smart-btn {
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px); /* වීදුරු එෆෙක්ට් එක */
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+            border-radius: 15px;
+            padding: 15px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            color: white;
+            transition: transform 0.2s, background 0.2s;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .smart-btn:active {
+            transform: scale(0.98);
+        }
+
+        .icon-box {
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.2);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            font-size: 20px;
+        }
+
+        .btn-text h3 {
+            margin: 0;
+            font-size: 16px;
+        }
+        
+        .btn-text p {
+            margin: 2px 0 0;
+            font-size: 12px;
+            opacity: 0.8;
+        }
+
+        /* Special Action Grid */
+        .action-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .action-box {
+            background: rgba(0,0,0,0.2);
+            padding: 15px;
+            border-radius: 15px;
+            text-align: center;
+            text-decoration: none;
+            color: white;
+        }
+        
+        .footer {
+            text-align: center;
+            font-size: 10px;
+            opacity: 0.6;
+            margin-top: 40px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="phone-container">
+        
+        <div class="profile-section">
+            <img src="https://via.placeholder.com/150" alt="Logo" class="profile-img"> 
+            <div class="shop-name">CITY LAUNDRY</div>
+            <div class="tagline">ඔබේ රෙදි, අපේ වගකීම.</div>
+        </div>
+
+        <div class="action-grid">
+            <a href="tel:+94700000000" class="action-box">
+                <i class="fas fa-phone"></i><br>Call Us
+            </a>
+            <a href="https://goo.gl/maps/xyz" class="action-box">
+                <i class="fas fa-map-marker-alt"></i><br>Location
+            </a>
+        </div>
+
+        <a href="https://wa.me/947XXXXXXXX?text=මට_Pickup_එකක්_දාගන්න_ඕන" class="smart-btn">
+            <div class="icon-box"><i class="fas fa-truck"></i></div>
+            <div class="btn-text">
+                <h3>Request Pickup</h3>
+                <p>අපි ඇවිත් අරන් යන්නම්</p>
+            </div>
+            <i class="fas fa-chevron-right" style="margin-left: auto;"></i>
+        </a>
+
+        <a href="#" class="smart-btn">
+            <div class="icon-box"><i class="fas fa-file-invoice-dollar"></i></div>
+            <div class="btn-text">
+                <h3>Price List</h3>
+                <p>සේවා මිල ගණන් බලන්න</p>
+            </div>
+            <i class="fas fa-chevron-right" style="margin-left: auto;"></i>
+        </a>
+
+        <a href="#" class="smart-btn" style="background: rgba(255,215,0,0.2); border-color: gold;">
+            <div class="icon-box" style="color: gold;"><i class="fas fa-star"></i></div>
+            <div class="btn-text">
+                <h3>Rate Us</h3>
+                <p>අප ගැන ඔබේ අදහස</p>
+            </div>
+            <i class="fas fa-chevron-right" style="margin-left: auto;"></i>
+        </a>
+
+        <div class="footer">Powered by ST Imagix</div>
+    </div>
+
+</body>
+</html>
